@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Payment</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head><body>
+<div class="nav">
+  <div class="inner">
+    <div class="header">
+      <img src="assets/logo.svg" alt="" />
+      <h1>Rainbow Books</h1>
+    </div>
+    <div class="row small" style="gap:18px">
+      <a href="index.html" >Home</a>
+      <a href="catalogue.html" style="text-decoration:underline">Catalogue</a>
+      <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      <a href="staff.html" >Store Staff</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Payment</h2>
+  <form onsubmit="payNowStub(event)">
+    <div class="row" style="align-items:flex-start">
+      <div class="card" style="flex:2">
+        <h3>Card Details (prototype)</h3>
+        <div class="field"><label>Card Number</label><input placeholder="4111 1111 1111 1111"/></div>
+        <div class="row" style="gap:12px">
+          <div class="field" style="flex:1"><label>Expiry</label><input placeholder="MM/YY"/></div>
+          <div class="field" style="flex:1"><label>CVC</label><input placeholder="123"/></div>
+        </div>
+        <div class="field"><label>Name on Card</label><input placeholder="Jane Doe"/></div>
+        <div class="small">No real charges. Simulated via stub.</div>
+        <button class="btn" type="submit">Pay Now</button>
+      </div>
+      <div class="card" style="flex:1">
+        <h3>Order Summary</h3>
+        <div class="small">Items from your cart.</div>
+        <hr/>
+        <div><strong>Total:</strong> <span id="cart-total" class="mono">A$ 0.00</span></div>
+      </div>
+    </div>
+  </form>
+</div>
+<script>document.addEventListener('DOMContentLoaded', renderCartTable);</script>
+
+<div class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between">
+      <div>© Rainbow Books — prototype site</div>
+      <div class="small">No real payments are taken; for assignment use only.</div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body></html>

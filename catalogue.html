@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Catalogue</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head><body>
+<div class="nav">
+  <div class="inner">
+    <div class="header">
+      <img src="assets/logo.svg" alt="" />
+      <h1>Rainbow Books</h1>
+    </div>
+    <div class="row small" style="gap:18px">
+      <a href="index.html" >Home</a>
+      <a href="catalogue.html" style="text-decoration:underline">Catalogue</a>
+      <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      <a href="staff.html" >Store Staff</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Catalogue</h2>
+  <div class="row" style="align-items:flex-start">
+    <div class="card" style="min-width:280px;max-width:320px">
+      <h3>Filters</h3>
+      <div class="field"><label>Category</label><select><option>All</option><option>Fiction</option><option>Children</option></select></div>
+      <div class="field"><label>Format</label><select><option>All</option><option>Paperback</option><option>Hardback</option><option>eBook</option></select></div>
+      <div class="field"><label>Availability</label><select><option>All</option><option>In stock (Collins St)</option><option>Warehouse</option></select></div>
+      <a class="btn" href="#">Apply</a>
+    </div>
+    <div style="flex:1">
+      <div class="grid">
+        <div class="card">
+          <div class="cover">Cover</div>
+          <h3>The Melbourne Mystery</h3>
+          <div class="small">Veronica Watson</div>
+          <div class="small">A$ 26.99</div><br/>
+          <a class="btn" href="product.html">View</a>
+          <a class="btn secondary" href="#" onclick="addToCart({sku:'MM-001',title:'The Melbourne Mystery', price:26.99, qty:1}); return false;">Add to Cart</a>
+        </div>
+        <div class="card">
+          <div class="cover">Cover</div>
+          <h3>Kids Book of Oz</h3>
+          <div class="small">J. Croft</div>
+          <div class="small">A$ 18.99</div><br/>
+          <a class="btn" href="product.html">View</a>
+          <a class="btn secondary" href="#" onclick="addToCart({sku:'KO-002',title:'Kids Book of Oz', price:18.99, qty:1}); return false;">Add to Cart</a>
+        </div>
+        <div class="card">
+          <div class="cover">Cover</div>
+          <h3>Australian Classics</h3>
+          <div class="small">R. Books</div>
+          <div class="small">A$ 29.50</div><br/>
+          <a class="btn" href="product.html">View</a>
+          <a class="btn secondary" href="#" onclick="addToCart({sku:'AC-003',title:'Australian Classics', price:29.50, qty:1}); return false;">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between">
+      <div>© Rainbow Books — prototype site</div>
+      <div class="small">No real payments are taken; for assignment use only.</div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body></html>

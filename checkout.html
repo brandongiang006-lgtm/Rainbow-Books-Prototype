@@ -1,0 +1,69 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Checkout</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head><body>
+<div class="nav">
+  <div class="inner">
+    <div class="header">
+      <img src="assets/logo.svg" alt="" />
+      <h1>Rainbow Books</h1>
+    </div>
+    <div class="row small" style="gap:18px">
+      <a href="index.html" >Home</a>
+      <a href="catalogue.html" style="text-decoration:underline">Catalogue</a>
+      <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      <a href="staff.html" >Store Staff</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Checkout</h2>
+  <form onsubmit="placeOrderStub(event)">
+    <div class="row" style="align-items:flex-start">
+      <div style="flex:2">
+        <div class="card">
+          <h3>Fulfilment</h3>
+          <div class="field"><label>Method</label>
+            <select><option>Ship to address</option><option>Click & Collect (store pickup)</option></select>
+          </div>
+          <div class="field"><label>Store (for C&C)</label>
+            <select><option>Collins St (In stock)</option><option>Bayswater</option></select>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Shipping Address</h3>
+          <div class="field"><label>Full Name</label><input placeholder="Jane Doe" /></div>
+          <div class="field"><label>Address Line 1</label><input placeholder="123 Collins St"/></div>
+          <div class="row" style="gap:12px">
+            <div class="field" style="flex:1"><label>City</label><input placeholder="Melbourne"/></div>
+            <div class="field" style="flex:1"><label>Postcode</label><input placeholder="3000"/></div>
+          </div>
+        </div>
+      </div>
+      <div style="flex:1">
+        <div class="card">
+          <h3>Contact</h3>
+          <div class="field"><label>Email</label><input placeholder="you@example.com"/></div>
+          <div class="field"><label>Phone</label><input placeholder="+61 ..."/></div>
+          <div class="field"><label>Delivery Speed</label>
+            <select><option>Standard (2–4 days)</option><option>Express</option></select>
+          </div>
+          <button class="btn green" type="submit">Continue to Payment</button>
+        </div>
+      </div>
+    </div>
+  </form>
+</div>
+
+<div class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between">
+      <div>© Rainbow Books — prototype site</div>
+      <div class="small">No real payments are taken; for assignment use only.</div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body></html>

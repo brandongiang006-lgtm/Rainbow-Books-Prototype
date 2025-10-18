@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Product — The Melbourne Mystery</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head><body>
+<div class="nav">
+  <div class="inner">
+    <div class="header">
+      <img src="assets/logo.svg" alt="" />
+      <h1>Rainbow Books</h1>
+    </div>
+    <div class="row small" style="gap:18px">
+      <a href="index.html" >Home</a>
+      <a href="catalogue.html" style="text-decoration:underline">Catalogue</a>
+      <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      <a href="staff.html" >Store Staff</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <div class="row">
+    <div class="cover">Cover</div>
+    <div style="flex:1">
+      <h2>The Melbourne Mystery</h2>
+      <div class="small">by Veronica Watson</div>
+      <p>Gripping literary mystery set in Melbourne's laneways. A showcase title from Rainbow Books Publishing.</p>
+      <div class="badge">In stock — Collins St</div><br/><br/>
+      <div class="row">
+        <a class="btn" href="#" onclick="addToCart({sku:'MM-001',title:'The Melbourne Mystery', price:26.99, qty:1}); return false;">Add to Cart (A$ 26.99)</a>
+        <a class="btn secondary" href="cart.html">Go to Cart</a>
+      </div>
+      <hr/>
+      <div class="small">ISBN 978-0-000000-1 • Paperback • 320 pages</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between">
+      <div>© Rainbow Books — prototype site</div>
+      <div class="small">No real payments are taken; for assignment use only.</div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Cart</title>
+<link rel="stylesheet" href="assets/styles.css"/>
+</head><body>
+<div class="nav">
+  <div class="inner">
+    <div class="header">
+      <img src="assets/logo.svg" alt="" />
+      <h1>Rainbow Books</h1>
+    </div>
+    <div class="row small" style="gap:18px">
+      <a href="index.html" >Home</a>
+      <a href="catalogue.html" style="text-decoration:underline">Catalogue</a>
+      <a href="cart.html">Cart (<span data-cart-count>0</span>)</a>
+      <a href="staff.html" >Store Staff</a>
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2>Your Cart</h2>
+  <table class="table">
+    <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Subtotal</th></tr></thead>
+    <tbody id="cart-body"><tr><td colspan="4" class="small">Loading…</td></tr></tbody>
+  </table>
+  <div class="row" style="justify-content:space-between; margin-top:12px">
+    <div class="small">Prototype only — pricing is static.</div>
+    <div><strong>Total: <span id="cart-total" class="mono">A$ 0.00</span></strong></div>
+  </div>
+  <div class="row" style="margin-top:16px">
+    <a class="btn secondary" href="catalogue.html">Continue Shopping</a>
+    <a class="btn green" href="checkout.html">Proceed to Checkout</a>
+  </div>
+</div>
+<script>document.addEventListener('DOMContentLoaded', renderCartTable);</script>
+
+<div class="footer">
+  <div class="container">
+    <div class="row" style="justify-content:space-between">
+      <div>© Rainbow Books — prototype site</div>
+      <div class="small">No real payments are taken; for assignment use only.</div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+</body></html>
